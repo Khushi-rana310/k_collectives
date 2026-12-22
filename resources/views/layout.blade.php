@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html class="no-js" lang="en">
   
-<!-- Mirrored from html.laralink.com/glowify/home-v2.html by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 16 Dec 2026 09:49:04 GMT -->
 <head>
     <!-- Meta Tags -->
     <meta charset="utf-8">
@@ -9,14 +8,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="author" content="Laralink">
     <!-- Favicon Icon -->
-    <link rel="icon" href="assets/images/favicon.png">
+    <link rel="icon" href="{{ asset('assets/images/favicon.png') }}">
     <!-- Site Title -->
     <title>Glowify - Beauty E-Commerce</title>
-    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
-    <link rel="stylesheet" href="assets/css/fontawesome.min.css">
-    <link rel="stylesheet" href="assets/css/slick.min.css">
-    <link rel="stylesheet" href="assets/css/select2.min.css">
-    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="{{ asset('assets/css/bootstrap.min.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets/css/fontawesome.min.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets/css/slick.min.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets/css/select2.min.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets/css/style.css') }}">
   </head>
   <body>
     <!-- Start Header Section -->
@@ -37,17 +36,17 @@
                 <li>
                   <div class="cs_dropdown cs_language_wrap">
                     <button class="cs_language_toggle cs_dropdown_btn">
-                      <img src="assets/images/icons/language_icon_1.svg" alt="Icon"> Eng
+                      <img src="{{ asset('assets/images/icons/language_icon_1.svg') }}" alt="Icon"> Eng
                       <svg width="13" height="7" viewBox="0 0 13 7" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M6.50003 7C6.3489 7 6.19763 6.94298 6.08226 6.82908L0.173173 0.995781C-0.0577243 0.767845 -0.0577243 0.398743 0.173173 0.170952C0.40407 -0.0568383 0.777967 -0.0569841 1.00872 0.170952L6.50003 5.59184L11.9913 0.170952C12.2222 -0.0569841 12.5961 -0.0569841 12.8269 0.170952C13.0576 0.398889 13.0578 0.767991 12.8269 0.995781L6.9178 6.82908C6.80242 6.94298 6.65115 7 6.50003 7Z" fill="currentColor"/>
+                        <path d="M6.50003 7C6.3489 7 6.19763 6.94298 6.08226 6.82908L0.173173 0.995781C-0.0577243 0.767845 -0.0577243 0.398743 0.173173 0.170952C0.40407 -0.0568383 0.777967 -0.0569841 1.00872 0.170952L6.50003 5.59184L11.9913 0.170952C12.2222 -0.0569841 12.5961 -0.0569841 12.8269 0.170952C13.0576 0.40459 13.0576 0.77792 12.8269 1.00872L6.50003 7Z" fill="currentColor"/>
                       </svg>               
                     </button>
                     <ul class="cs_dropdown_content cs_language_list">
                       <li>
-                        <a href="#"><img src="assets/images/icons/language_icon_1.svg" alt="Icon">Eng - English</a>
+                        <a href="#"><img src="{{ asset('assets/images/icons/language_icon_1.svg') }}" alt="Icon">Eng - English</a>
                       </li>
                       <li>
-                        <a href="#"><img src="assets/images/icons/language_icon_2.svg" alt="Icon">Ar - الترجمة</a>
+                        <a href="#"><img src="{{ asset('assets/images/icons/language_icon_2.svg') }}" alt="Icon">Ar - الترجمة</a>
                       </li>
                     </ul>
                   </div>
@@ -75,7 +74,7 @@
           <div class="cs_main_header_in">
             <div class="cs_main_header_left">
               <a class="cs_site_branding" href="index-2.html">
-                <img src="assets/images/logo.svg" alt="Logo">
+                <img src="{{ asset('assets/images/logo.svg') }}" alt="Logo">
               </a>
               <div class="cs_header_search_form_wrap">
                 <form action="#" class="cs_header_search_with_category_form">
@@ -116,12 +115,12 @@
             </div>
             <div class="cs_main_header_right">
               <button class="cs_mobile_search_toggle cs_mobile_show" type="button">
-                <img src="assets/images/icons/search.svg" alt="">   
+                <img src="{{ asset('assets/images/icons/search.svg') }}" alt="">   
               </button>
               <ul class="cs_header_list cs_mp_0">
                 <li>
                   <div class="cs_header_credential_btns">
-                    <a href="login.html"><img src="assets/images/icons/user.svg" alt=""></a>
+                    <a href="login.html"><img src="{{ asset('assets/images/icons/user.svg') }}" alt=""></a>
                     <span>
                       <a href="login.html">Log in</a> / <a href="signup.html">Sign Up</a>
                     </span>
@@ -129,7 +128,7 @@
                 </li>
                 <li>
                   <button type="button" class="cs_cart_btn">
-                    <img src="assets/images/icons/bag.svg" alt="">
+                    <img src="{{ asset('assets/images/icons/bag.svg') }}" alt="">
                     <span class="cs_cart_label cs_accent_bg cs_white_color">3</span>
                     <span>My Bag <b>($54.97)</b></span>          
                   </button>
@@ -146,7 +145,7 @@
               <div class="cs_nav_wrap">
                 <div class="cs_site_branding_wrap cs_mobile_show">
                   <a class="cs_site_branding" href="index-2.html">
-                    <img src="assets/images/logo.svg" alt="Logo">
+                    <img src="{{ asset('assets/images/logo.svg') }}" alt="Logo">
                   </a>
                   <button class="cs_close_mobile_active">
                     <i class="fa-regular fa-circle-xmark"></i>
@@ -158,55 +157,55 @@
                     <ul class="cs_nav_category_list cs_dropdown_content">
                       <li>
                         <a href="shop-catalog.html">
-                          <img src="assets/images/nav-category/1.jpg" alt="Product">
+                          <img src="{{ asset('assets/images/nav-category/1.jpg') }}" alt="Product">
                           <span>New Arrivals</span>
                         </a>
                       </li>
                       <li>
                         <a href="shop-catalog-v2.html">
-                          <img src="assets/images/nav-category/2.jpg" alt="Product">
+                          <img src="{{ asset('assets/images/nav-category/2.jpg') }}" alt="Product">
                           <span>Flash Sale</span>
                         </a>
                       </li>
                       <li>
                         <a href="shop-catalog-v3.html">
-                          <img src="assets/images/nav-category/3.jpg" alt="Product">
+                          <img src="{{ asset('assets/images/nav-category/3.jpg') }}" alt="Product">
                           <span>Special Offer!</span>
                         </a>
                       </li>
                       <li>
                         <a href="shop-catalog.html">
-                          <img src="assets/images/nav-category/4.jpg" alt="Product">
+                          <img src="{{ asset('assets/images/nav-category/4.jpg') }}" alt="Product">
                           <span>Skincare</span>
                         </a>
                       </li>
                       <li>
                         <a href="shop-catalog-v2.html">
-                          <img src="assets/images/nav-category/5.jpg" alt="Product">
+                          <img src="{{ asset('assets/images/nav-category/5.jpg') }}" alt="Product">
                           <span>Body Care</span>
                         </a>
                       </li>
                       <li>
                         <a href="shop-catalog-v3.html">
-                          <img src="assets/images/nav-category/6.jpg" alt="Product">
+                          <img src="{{ asset('assets/images/nav-category/6.jpg') }}" alt="Product">
                           <span>Haircare</span>
                         </a>
                       </li>
                       <li>
                         <a href="shop-catalog.html">
-                          <img src="assets/images/nav-category/7.jpg" alt="Product">
+                          <img src="{{ asset('assets/images/nav-category/7.jpg') }}" alt="Product">
                           <span>Beauty Tools</span>
                         </a>
                       </li>
                       <li>
                         <a href="shop-catalog-v2.html">
-                          <img src="assets/images/nav-category/10.jpg" alt="Product">
+                          <img src="{{ asset('assets/images/nav-category/10.jpg') }}" alt="Product">
                           <span>Makeup</span>
                         </a>
                       </li>
                       <li>
                         <a href="shop-catalog-v3.html">
-                          <img src="assets/images/nav-category/9.jpg" alt="Product">
+                          <img src="{{ asset('assets/images/nav-category/9.jpg') }}" alt="Product">
                           <span>Face Care</span>
                         </a>
                       </li>
@@ -408,7 +407,7 @@
           <div class="cs_footer_col">
             <div class="cs_footer_widget">
               <h2 class="cs_widget_title cs_secondary_font cs_semibold cs_fs_16 text-uppercase cs_white_color">PAYMENT</h2>
-              <div class="cs_payment_img"><img src="assets/images/payment.svg" alt="Payment"></div>
+              <div class="cs_payment_img"><img src="{{ asset('assets/images/payment.svg') }}" alt="Payment"></div>
             </div>
             <div class="cs_footer_widget">
               <h2 class="cs_widget_title cs_secondary_font cs_semibold cs_fs_16 text-uppercase cs_white_color">CONTACT INFORMATION</h2>
@@ -451,13 +450,13 @@
     </footer>
     <!-- End Footer Section -->
     <!-- Script -->
-    <script data-cfasync="false" src="../cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
-    <script src="assets/js/jquery-3.6.0.min.js"></script>
-    <script src="assets/js/jquery.slick.min.js"></script>
-    <script src="assets/js/select2.min.js"></script>
-    <script src="assets/js/main.js"></script>
+    <script data-cfasync="false" src="{{ asset('../cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js') }}"></script>
+    <script src="{{ asset('assets/js/jquery-3.6.0.min.js') }}"></script>
+    <script src="{{ asset('assets/js/jquery.slick.min.js') }}"></script>
+    <script src="{{ asset('assets/js/select2.min.js') }}"></script>
+    <script src="{{ asset('assets/js/main.js') }}"></script>
     <script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6acc55d0d0cc6bc',t:'MTc5NzQxNDQ5MQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='../cdn-cgi/challenge-platform/h/b/scripts/jsd/9bc446e81c12/main9858.js?ray=a6acc55d0d0cc6bc',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"6f756f02820545e3be40ddc6eb6154c3","r":1,"spa":2}' crossorigin="anonymous"></script>
 </body>
 
-<!-- Mirrored from html.laralink.com/glowify/home-v2.html by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 16 Dec 2026 09:49:10 GMT -->
+
 </html>
