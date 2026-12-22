@@ -73,8 +73,8 @@
         <div class="container">
           <div class="cs_main_header_in">
             <div class="cs_main_header_left">
-              <a class="cs_site_branding" href="index-2.html">
-                <img src="{{ asset('assets/images/logo.svg') }}" alt="Logo">
+              <a class="cs_site_branding" style="width: 109px" href="index-2.html">
+                <img src="{{ asset('assets/images/crochetproducts/logo.png') }}" alt="Logo">
               </a>
               <div class="cs_header_search_form_wrap">
                 <form action="#" class="cs_header_search_with_category_form">
@@ -120,9 +120,9 @@
               <ul class="cs_header_list cs_mp_0">
                 <li>
                   <div class="cs_header_credential_btns">
-                    <a href="login.html"><img src="{{ asset('assets/images/icons/user.svg') }}" alt=""></a>
+                    <a href="{{ route('login') }}"><img src="{{ asset('assets/images/icons/user.svg') }}" alt=""></a>
                     <span>
-                      <a href="login.html">Log in</a> / <a href="signup.html">Sign Up</a>
+                      <a href="{{ route('login') }}">Log in</a> / <a href="{{ route('register') }}">Sign Up</a>
                     </span>
                   </div>
                 </li>
@@ -145,7 +145,7 @@
               <div class="cs_nav_wrap">
                 <div class="cs_site_branding_wrap cs_mobile_show">
                   <a class="cs_site_branding" href="index-2.html">
-                    <img src="{{ asset('assets/images/logo.svg') }}" alt="Logo">
+                    <img src="{{ asset('assets/images/crochetproducts/klogo.png') }}" alt="Logo">
                   </a>
                   <button class="cs_close_mobile_active">
                     <i class="fa-regular fa-circle-xmark"></i>
@@ -215,16 +215,16 @@
                     <span class="cs_mobile_tab_btn cs_mobile_show">Menu</span>
                     <ul class="cs_nav_list">
                       <li class="menu-item-has-children">
-                        <a href="index-2.html">Home</a>
-                        <ul>
+                        <a href="{{ route('home') }}">Home</a>
+                        {{-- <ul>
                           <li><a href="index-2.html">Home V1 - Default</a></li>
                           <li><a href="home-v2.html">Home V2 - Classic</a></li>
                           <li><a href="home-v3.html">Home V3 - Modern</a></li>
-                        </ul>
+                        </ul> --}}
                       </li>
                       <li class="menu-item-has-children cs_mega_menu">
-                        <a href="shop.html">Shop</a>
-                        <ul class="cs_mega_wrapper">
+                        <a href="{{ route('shop') }}">Shop</a>
+                        {{-- <ul class="cs_mega_wrapper">
                           <li class="menu-item-has-children">
                             <h4>Shop Variation</h4>
                             <ul>
@@ -298,19 +298,19 @@
                               </div>
                             </a>
                           </li>
-                        </ul>
+                        </ul> --}}
                       </li>
                       <li class="menu-item-has-children">
-                        <a href="product-details.html">Product</a>
-                        <ul>
+                        <a href="{{ route('product_view') }}">Product</a>
+                        {{-- <ul>
                           <li><a href="product-details.html">Product Details V1</a></li>
                           <li><a href="product-details-v2.html">Product Details V2</a></li>
                           <li><a href="product-details-v3.html">Product Details V3</a></li>
                           <li><a href="product-details-v4.html">Product Details V4</a></li>
-                        </ul>
+                        </ul> --}}
                       </li>
-                      <li class="menu-item-has-children">
-                        <a href="blog.html">Blog</a>
+                      {{-- <li class="menu-item-has-children">
+                        <a href="{{ route('blog') }}">Blog</a>
                         <ul>
                           <li><a href="blog.html">Default Blog</a></li>
                           <li><a href="blog-list.html">Blog List</a></li>
@@ -319,8 +319,8 @@
                           <li><a href="blog-details.html">Blog Details</a></li>
                           <li><a href="blog-details-right-sidebar.html">Blog Details Right Sidebar</a></li>
                         </ul>
-                      </li>
-                      <li class="menu-item-has-children">
+                      </li> --}}
+                      {{-- <li class="menu-item-has-children">
                         <a href="#">Pages</a>
                         <ul>
                           <li><a href="about.html">About Us</a></li>
@@ -330,8 +330,8 @@
                           <li><a href="faq.html">FAQ</a></li>
                           <li><a href="404.html">404 Error</a></li>
                         </ul>
-                      </li>
-                      <li><a href="contact.html">Contact</a></li>
+                      </li> --}}
+                      <li><a href="{{ route('contact') }}">Contact</a></li>
                     </ul>
                   </nav>
                   <div class="cs_header_social cs_mobile_show">
@@ -350,9 +350,8 @@
 
 
 
+@yield('content')
 
-
-    
     <footer class="cs_footer cs_style_2 cs_primary_bg cs_white_color cs_light">
       <div class="container">
         <div class="cs_footer_row">
@@ -360,9 +359,10 @@
             <div class="cs_footer_widget">
               <h2 class="cs_widget_title cs_secondary_font cs_semibold cs_fs_16 text-uppercase cs_white_color">MY ACCOUNT</h2>
               <ul class="cs_menu_widget cs_mp_0">
-                <li><a href="login.html">Sign In</a></li>
-                <li><a href="blog.html">New Bag</a></li>
-                <li><a href="wishlist.html">My Wishlist</a></li>
+                <li><a href="{{ route('login') }}">Sign In</a></li>
+                <li><a href="{{ route('register') }}">Register</a></li>
+                <li><a href="{{ route('cart')}}">New Bag</a></li>
+                {{-- <li><a href="{{}}">My Wishlist</a></li> --}}
                 <li><a href="#">Track My Order</a></li>
                 <li><a href="#">Help</a></li>
               </ul>
@@ -418,7 +418,7 @@
                       <path d="M17.2324 13.9201C16.0242 12.8867 14.798 12.2608 13.6047 13.2926L12.8921 13.9162C12.3707 14.3689 11.4014 16.484 7.65346 12.1726C3.90634 7.86665 6.1362 7.19621 6.65834 6.74743L7.37483 6.12304C8.56195 5.08889 8.11395 3.78704 7.25776 2.44694L6.74107 1.63524C5.88098 0.29826 4.94439 -0.579789 3.75415 0.452797L3.11102 1.01475C2.58498 1.39797 1.11454 2.64363 0.757853 5.01007C0.328585 7.84948 1.68273 11.101 4.78517 14.6686C7.88371 18.2378 10.9175 20.0306 13.7912 19.9993C16.1795 19.9736 17.6219 18.692 18.073 18.2261L18.7184 17.6633C19.9056 16.6315 19.168 15.581 17.959 14.5453L17.2324 13.9201Z" fill="currentColor"/>
                     </svg>                    
                   </i>
-                  <a href="tel:+1(555)123-4567">+1 (555) 123-4567</a>
+                  <a href="tel:+919896023532">+91 9896023532</a>
                 </li>
                 <li>
                   <i>
@@ -444,7 +444,7 @@
               <a href="#">Terms & Condition</a>
             </li>
           </ul>
-          <p class="cs_copyright mb-0">Copyright © 2023 Glowify. All Rights Reserved.</p>
+          <p class="cs_copyright mb-0">Copyright © 2026 K Collectives. All Rights Reserved.</p>
         </div>
       </div>
     </footer>

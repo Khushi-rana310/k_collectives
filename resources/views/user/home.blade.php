@@ -1,4 +1,6 @@
-    <div class="cs_site_header_height_1"></div>
+    @extends('layout')
+    @section('content')
+     <div class="cs_site_header_height_1"></div>
     <div class="cs_cart_card_wrap">
       <div class="cs_cart_card">
         <div class="cs_cart_card_head cs_gray_bg">
@@ -11,7 +13,7 @@
               <li>
                 <div class="cs_cart_card_item">
                   <div class="cs_cart_card_item_left">
-                    <img src="assets/images/product_1.png" alt="Product">
+                    <img src="{{ asset('assets/images/product_1.png') }}" alt="Product">
                   </div>
                   <div class="cs_cart_card_item_right">
                     <h3 class="cs_fs_18 cs_medium">Rosewater Hydrating Mist</h3>
@@ -32,7 +34,7 @@
               <li>
                 <div class="cs_cart_card_item">
                   <div class="cs_cart_card_item_left">
-                    <img src="assets/images/product_2.png" alt="Product">
+                    <img src="{{ asset('assets/images/product_2.png') }}" alt="Product">
                   </div>
                   <div class="cs_cart_card_item_right">
                     <h3 class="cs_fs_18 cs_medium">Charcoal Detoxifying Mask</h3>
@@ -53,7 +55,7 @@
               <li>
                 <div class="cs_cart_card_item">
                   <div class="cs_cart_card_item_left">
-                    <img src="assets/images/product_3.png" alt="Product">
+                    <img src="{{ asset('assets/images/product_3.png') }}" alt="Product">
                   </div>
                   <div class="cs_cart_card_item_right">
                     <h3 class="cs_fs_18 cs_medium">Rosewater Hydrating Mist</h3>
@@ -1347,3 +1349,5 @@
         </div>
       </div>
     </div>
+    @endsection
+   

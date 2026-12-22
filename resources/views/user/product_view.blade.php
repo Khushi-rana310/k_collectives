@@ -1,4 +1,5 @@
-
+@extends('layout')
+    @section('content')
     <div class="cs_site_header_height_1"></div>
     <div class="cs_cart_card_wrap">
       <div class="cs_cart_card">
@@ -33,7 +34,7 @@
               <li>
                 <div class="cs_cart_card_item">
                   <div class="cs_cart_card_item_left">
-                    <img src="assets/images/product_2.png" alt="Product">
+                    <img src="{{ asset('assets/images/product_2.png') }}" alt="Product">
                   </div>
                   <div class="cs_cart_card_item_right">
                     <h3 class="cs_fs_18 cs_medium">Charcoal Detoxifying Mask</h3>
@@ -54,7 +55,7 @@
               <li>
                 <div class="cs_cart_card_item">
                   <div class="cs_cart_card_item_left">
-                    <img src="assets/images/product_3.png" alt="Product">
+                    <img src="{{ asset('assets/images/product_3.png') }}" alt="Product">
                   </div>
                   <div class="cs_cart_card_item_right">
                     <h3 class="cs_fs_18 cs_medium">Rosewater Hydrating Mist</h3>
@@ -95,55 +96,55 @@
     <!-- Start Product Details -->
     <div class="container">
       <div class="cs_height_45 cs_height_lg_45"></div>
-      <ol class="breadcrumb cs_fs_18 mb-0">
-        <li class="breadcrumb-item"><a href="home-v2.html">Home</a></li>
+      {{-- <ol class="breadcrumb cs_fs_18 mb-0"> --}}
+        {{-- <li class="breadcrumb-item"><a href="home-v2.html">Home</a></li>
         <li class="breadcrumb-item"><a href="shop.html">Shop</a></li>
-        <li class="breadcrumb-item active">Details</li>
-      </ol>
+        <li class="breadcrumb-item active">Details</li> --}}
+      {{-- </ol> --}}
       <div class="cs_height_45 cs_height_lg_45"></div>
       <div class="row cs_gap_y_30">
         <div class="col-lg-6">
           <div class="cs_single_product_slider_1 cs_type_1">
             <div class="cs_single_product_thumb">
               <div class="cs_single_product_thumb_item cs_product_zoom">
-                <img src="assets/images/details/product_details_6.png" alt="Thumb">
+                <img src="{{ asset('assets/images/details/product_details_6.png') }}" alt="Thumb">
               </div>
               <div class="cs_single_product_thumb_item cs_product_zoom">
-                <img src="assets/images/details/product_details_5.png" alt="Thumb">
+                <img src="{{ asset('assets/images/details/product_details_5.png') }}" alt="Thumb">
               </div>
               <div class="cs_single_product_thumb_item cs_product_zoom">
-                <img src="assets/images/details/product_details_7.png" alt="Thumb">
+                <img src="{{ asset('assets/images/details/product_details_7.png') }}" alt="Thumb">
               </div>
               <div class="cs_single_product_thumb_item cs_product_zoom">
-                <img src="assets/images/details/product_details_6.png" alt="Thumb">
+                <img src="{{ asset('assets/images/details/product_details_6.png') }}" alt="Thumb">
               </div>
               <div class="cs_single_product_thumb_item cs_product_zoom">
-                <img src="assets/images/details/product_details_5.png" alt="Thumb">
+                <img src="{{ asset('assets/images/details/product_details_5.png') }}" alt="Thumb">
               </div>
               <div class="cs_single_product_thumb_item cs_product_zoom">
-                <img src="assets/images/details/product_details_7.png" alt="Thumb">
+                <img src="{{ asset('assets/images/details/product_details_7.png') }}" alt="Thumb">
               </div>
             </div>
             <div class="cs_height_30 cs_height_lg_30"></div>
             <div class="position-relative">
               <div class="cs_single_product_nav">
                 <div class="cs_single_product_thumb_mini">
-                  <img src="assets/images/details/product_details_6.png" alt="Thumb">
+                  <img src="{{ asset('assets/images/details/product_details_6.png') }}" alt="Thumb">
                 </div>
                 <div class="cs_single_product_thumb_mini">
-                  <img src="assets/images/details/product_details_5.png" alt="Thumb">
+                  <img src="{{ asset('assets/images/details/product_details_5.png') }}" alt="Thumb">
                 </div>
                 <div class="cs_single_product_thumb_mini">
-                  <img src="assets/images/details/product_details_7.png" alt="Thumb">
+                  <img src="{{ asset('assets/images/details/product_details_7.png') }}" alt="Thumb">
                 </div>
                 <div class="cs_single_product_thumb_mini">
-                  <img src="assets/images/details/product_details_6.png" alt="Thumb">
+                  <img src="{{ asset('assets/images/details/product_details_6.png') }}" alt="Thumb">
                 </div>
                 <div class="cs_single_product_thumb_mini">
-                  <img src="assets/images/details/product_details_5.png" alt="Thumb">
+                  <img src="{{ asset('assets/images/details/product_details_5.png') }}" alt="Thumb">
                 </div>
                 <div class="cs_single_product_thumb_mini">
-                  <img src="assets/images/details/product_details_7.png" alt="Thumb">
+                  <img src="{{ asset('assets/images/details/product_details_7.png') }}" alt="Thumb">
                 </div>
               </div>
               <div class="cs_single_left_arrow">
@@ -696,3 +697,4 @@
         </div>
       </div>
     </div>
+  @endsection

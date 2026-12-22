@@ -1,4 +1,6 @@
-    <div class="cs_site_header_height_1"></div>
+   @extends('layout')
+    @section('content')
+   <div class="cs_site_header_height_1"></div>
     <div class="cs_cart_card_wrap">
       <div class="cs_cart_card">
         <div class="cs_cart_card_head cs_gray_bg">
@@ -280,3 +282,4 @@
       <div class="cs_height_120 cs_height_lg_70"></div>
     </section>
     <!-- End FAQ Section -->
+    @endsection

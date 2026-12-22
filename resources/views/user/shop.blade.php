@@ -1,3 +1,5 @@
+    @extends('layout')
+    @section('content')
     <div class="cs_site_header_height_1"></div>
     <div class="cs_cart_card_wrap">
       <div class="cs_cart_card">
@@ -1260,3 +1262,4 @@
         </div>
       </div>
     </div>
+    @endsection

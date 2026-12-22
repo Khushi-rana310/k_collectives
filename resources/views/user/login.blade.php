@@ -1,3 +1,5 @@
+    @extends('layout')
+    @section('content')
     <div class="cs_site_header_height_1"></div>
     <div class="cs_cart_card_wrap">
       <div class="cs_cart_card">
@@ -138,9 +140,10 @@
               <button class="cs_btn cs_style_1 cs_fs_18 cs_medium w-100">LOG IN</button>
             </form>
             <div class="cs_height_30 cs_height_lg_30"></div>
-            <p class="mb-0 cs_light cs_primary_color">Don't have an account? <a href="signup.html" class="cs_accent_color cs_semibold">Signup Now</a></p>
+            <p class="mb-0 cs_light cs_primary_color">Don't have an account? <a href="{{ route('register') }}" class="cs_accent_color cs_semibold">Signup Now</a></p>
           </div>
         </div>
       </div>
     </div>
     <div class="cs_height_150 cs_height_lg_80"></div>
+    @endsection
