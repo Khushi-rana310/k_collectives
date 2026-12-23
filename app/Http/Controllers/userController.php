@@ -27,10 +27,11 @@ class userController extends Controller
             ->first();
 
         if ($user) {
-            return back()->with(
+            return redirect()->route('home')->with(
                 'error',
                 'This email is already registered. Please login.'
             );
+
         }
 
         $token = Str::random(64);
