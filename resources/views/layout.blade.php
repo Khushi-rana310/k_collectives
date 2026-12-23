@@ -117,13 +117,20 @@
               <button class="cs_mobile_search_toggle cs_mobile_show" type="button">
                 <img src="{{ asset('assets/images/icons/search.svg') }}" alt="">   
               </button>
+              <span>
+                    @if(session('user_login'))
+                        <h2>Welcome, {{ session('user_name') }}!</h2>
+                    @endif
+                </span>
               <ul class="cs_header_list cs_mp_0">
                 <li>
                   <div class="cs_header_credential_btns">
                     <a href="{{ route('login') }}"><img src="{{ asset('assets/images/icons/user.svg') }}" alt=""></a>
+                    
                     <span>
                       <a href="{{ route('login') }}">Log in</a>
                     </span>
+                    
                   </div>
                 </li>
                 <li>

@@ -135,11 +135,26 @@ class userController extends Controller
                 ->delete();
         });
 
-        session(['user_login' => true]);
+        session([
+            'user_login' => true,
+            'user_id' => DB::table('users')
+                ->where('email', $pendingUser->email)
+                ->value('id'),
+
+            'user_name' => $pendingUser->name
+        ]);
 
         return redirect()->route('home')->with(
             'success',
             'Email verified successfully! Registration completed.'
         );
     }
+
+    public function logout()
+{
+    session()->flush();
+
+    return redirect()->route('login');
+}
+
 }
