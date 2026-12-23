@@ -122,7 +122,7 @@
                   <div class="cs_header_credential_btns">
                     <a href="{{ route('login') }}"><img src="{{ asset('assets/images/icons/user.svg') }}" alt=""></a>
                     <span>
-                      <a href="{{ route('login') }}">Log in</a> / <a href="{{ route('register') }}">Sign Up</a>
+                      <a href="{{ route('login') }}">Log in</a>
                     </span>
                   </div>
                 </li>
@@ -360,7 +360,7 @@
               <h2 class="cs_widget_title cs_secondary_font cs_semibold cs_fs_16 text-uppercase cs_white_color">MY ACCOUNT</h2>
               <ul class="cs_menu_widget cs_mp_0">
                 <li><a href="{{ route('login') }}">Sign In</a></li>
-                <li><a href="{{ route('register') }}">Register</a></li>
+                
                 <li><a href="{{ route('cart')}}">New Bag</a></li>
                 {{-- <li><a href="{{}}">My Wishlist</a></li> --}}
                 <li><a href="#">Track My Order</a></li>
