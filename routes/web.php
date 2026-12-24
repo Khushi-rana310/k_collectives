@@ -2,10 +2,15 @@
 
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\userController;
+use App\Http\Controllers\adminController;
+use App\Http\Controllers\ChatController;
 
 Route::get('/', function () {
     return view('user.home');
 });
+// Route::view('/chat', 'chat')->name('chat');
+Route::get('/chat', [ChatController::class, 'index']);
+Route::post('/chat', [ChatController::class, 'send'])->middleware('throttle:10,1')->name('chat.send');
 
 // login &register routes
 Route::get('/login', [userController::class, 'login_view'])->name('login');
@@ -50,3 +55,7 @@ Route::get('/checkout', function(){
 Route::get('/faq', function(){
    return view('user.faq');
 })->name('faq');
+
+
+//ADMIN ROUTES
+Route::get('/dashboard', [adminController::class, 'dashboard'])->name('dashboard');
