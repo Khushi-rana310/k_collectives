@@ -45,9 +45,6 @@
                       <li>
                         <a href="#"><img src="{{ asset('assets/images/icons/language_icon_1.svg') }}" alt="Icon">Eng - English</a>
                       </li>
-                      <li>
-                        <a href="#"><img src="{{ asset('assets/images/icons/language_icon_2.svg') }}" alt="Icon">Ar - الترجمة</a>
-                      </li>
                     </ul>
                   </div>
                 </li>
@@ -339,6 +336,11 @@
                         </ul>
                       </li> --}}
                       <li><a href="{{ route('contact') }}">Contact</a></li>
+                    </ul>
+                    <ul>
+                      <li>
+                        <a href="{{ route('chat') }}">chat with Bot</a></li>
+                      </li>
                     </ul>
                   </nav>
                   <div class="cs_header_social cs_mobile_show">
