@@ -20,12 +20,12 @@ class ChatController extends Controller
         return view('chat', compact('messages'));
     }
 
-    // Get a reply and save both messages
+    
     public function send(Request $request)
     {
         $data = $request->validate(['message' => 'required|string|max:1000']);
 
-        // $reply = $this->getReply($data['message']);
+       
         $reply = $this->getReply($data['message'], $this->chatId($request));
 
         if ($reply === null) {
@@ -39,7 +39,7 @@ class ChatController extends Controller
         return response()->json(['reply' => $reply]);
     }
 
-    // FAQ first, then AI. Returns null if the AI fails.
+   
     private function getReply(string $message, string $chatId): ?string
 {
     foreach (config('faq', []) as $faq) {
@@ -52,7 +52,7 @@ class ChatController extends Controller
         }
     }
 
-    // Last 10 saved messages, oldest first
+    
     $contents = ChatMessage::where('chat_id', $chatId)
         ->latest('id')->take(10)->get()->reverse()
         ->map(fn ($m) => [
@@ -85,10 +85,8 @@ class ChatController extends Controller
         if ($response->successful() && $reply) {
             return $reply;
         }
-
         logger()->error($model . ': ' . $response->body());
     }
-
     return null;
 }
 
@@ -97,7 +95,6 @@ class ChatController extends Controller
         if (! $request->session()->has('chat_id')) {
             $request->session()->put('chat_id', (string) Str::uuid());
         }
-
         return $request->session()->get('chat_id');
     }
 }
